@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: whitesmoke;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    width: 80%;
+
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.logo{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+
+nav ul{
+    display: flex;
+    gap: 1rem;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: gray;
+}
+
+button{
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: rgb(218, 219, 219);
+    color: rgb(0, 110, 255);
+    
+}
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.text-content-section{
+   flex: 1;
+ 
+}
+
+.main-heading{
+      font-size: 3rem;
+      text-transform: capitalize;
+      color: rgb(56, 56, 56);
+}
+
+.laun-serv{
+    font-size: 3rem;
+    color: rgba(30, 30, 237, 0.838);
+}
+
+.desc{
+    width: 440px;
+}
+
+#book-service{
+    width: 220px;
+    padding: 1rem;
+    margin-top: 2rem;
+    background-color: rgba(42, 42, 217, 0.811);;
+    color: white;
+    border-radius: 12px;
+}
+
+.img-content-section{
+    flex: 1;
+}
+
+.img-content-section img{
+    width: 450px;
+    height: 450px;
+    margin-left: 3rem;
+}
